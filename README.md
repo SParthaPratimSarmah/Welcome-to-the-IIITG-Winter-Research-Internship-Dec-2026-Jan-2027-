@@ -1,21 +1,16 @@
 # Welcome-to-the-IIITG-Winter-Research-Internship-Dec-2026-Jan-2027-
 Winter internship: Python, UAV communication and networks.
 
-
-
 ## Description
 
 This is a one-month research internship for Computer Science students. Students learn basic Python, learn how drones (UAVs) work, and do one small research project.
-
-The main question is: **how can a team of drones find a wildfire quickly and reach it quickly?**
-
 
 ## What is included
 
 - **Internship Booklet:** the goals, full plan, projects, rules and marks.
 - **Module 1:** Python Basics
 - **Module 2:** UAV Basics
-- **Module 3:** Multi-UAV Systems and Wildfire
+- **Module 3:** Multi-UAV Systems
 - **Module 4:** Mini-Project and Research Skills
 
 Each module has theory notes and practice questions.
